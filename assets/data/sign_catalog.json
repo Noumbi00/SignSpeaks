@@ -1,0 +1,24 @@
+{
+  "signs": [
+    {
+      "id": "HELLO",
+      "aslAsset": "assets/animations/asl/HELLO.mp4",
+      "lsfAsset": ""
+    },
+    {
+      "id": "THANK_YOU",
+      "aslAsset": "assets/animations/asl/THANK_YOU.mp4",
+      "lsfAsset": ""
+    },
+    {
+      "id": "PLEASE",
+      "aslAsset": "assets/animations/asl/PLEASE.mp4",
+      "lsfAsset": ""
+    },
+    {
+      "id": "HELP",
+      "aslAsset": "assets/animations/asl/HELP.mp4",
+      "lsfAsset": ""
+    }
+  ]
+}
